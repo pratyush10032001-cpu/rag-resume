@@ -1,0 +1,16 @@
+[project]
+name = "rag-resume"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "chromadb",
+    "langchain",
+    "langchain-community",
+    "langchain-groq",
+    "onnxruntime==1.16.3",
+    "pypdf",
+    "python-dotenv",
+    "sentence-transformers",
+]
