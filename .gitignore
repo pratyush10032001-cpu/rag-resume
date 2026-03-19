@@ -1,10 +1,8 @@
-# Python-generated files
+.venv/
+.env
 __pycache__/
-*.py[oc]
-build/
-dist/
-wheels/
-*.egg-info
-
-# Virtual environments
-.venv
+*.py[cod]
+.DS_Store
+chroma_db/
+.vscode/
+.python-version
